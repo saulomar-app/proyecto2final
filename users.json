@@ -1,0 +1,124 @@
+{
+  "users": [
+    {
+      "username": "juanperez",
+      "password": "$2b$10$8FdlaUmpHwSM1QsF5EyFieAVMo9DHmC.UjSYm7OuUt0Nl8rVvZ2XK",
+      "securityQuestion": "¿Nombre de tu primera mascota?",
+      "securityAnswer": "max"
+    },
+    {
+      "username": "mariagonzalez",
+      "password": "$2b$10$.8C0E0u9yXT.3rY6scEFiuF3vxlR6mcD9OZWvpR4NKByHuVjEnt3O",
+      "securityQuestion": "¿Ciudad donde naciste?",
+      "securityAnswer": "madrid"
+    },
+    {
+      "username": "pedrosanchez",
+      "password": "$2b$10$Imyebnqp5XFg2M9ytklZOu5D35LoqhcO/SgDUrAsog1XMV1dqt/3.",
+      "securityQuestion": "¿Nombre de tu colegio?",
+      "securityAnswer": "san jose"
+    },
+    {
+      "username": "anarodriguez",
+      "password": "$2b$10$bsXMF8Gxy/sD6Ml0Psw6meEHJov6r9xJ4Qq2jp.eLpx4dnLMWdt.i",
+      "securityQuestion": "¿Modelo de tu primer auto?",
+      "securityAnswer": "civic"
+    },
+    {
+      "username": "luismartinez",
+      "password": "$2b$10$uh7Bxa1vEgZ9Ban5xco0COnA1mR0w265qbdzz7RKNWz0197gQoPpq",
+      "securityQuestion": "¿Comida favorita?",
+      "securityAnswer": "pizza"
+    },
+    {
+      "username": "carmenlopez",
+      "password": "$2b$10$vDBS3K0EICu4SxeH0tmu2.h7nyPuR0CrtTV7vhJtAzK7LuCpMu8NO",
+      "securityQuestion": "¿Película favorita?",
+      "securityAnswer": "titanic"
+    },
+    {
+      "username": "josediaz",
+      "password": "$2b$10$gbHOhBwKCcZSmUQZRs.CbOGTcqE1J.dpmPsqyz6.K8tuM.O6sJaS2",
+      "securityQuestion": "¿Color favorito?",
+      "securityAnswer": "azul"
+    },
+    {
+      "username": "lauragomez",
+      "password": "$2b$10$fNMmm//52olLqb4tn9a9P.nnbGlPgLmQKBrhpWRai5CgU//QIoY4K",
+      "securityQuestion": "¿Día de tu cumpleaños?",
+      "securityAnswer": "15"
+    },
+    {
+      "username": "miguelhernandez",
+      "password": "$2b$10$8e6FnMchvE6wcQPDwfp3o.ZGhZsvBa3k9kft.ztKToMX.9211wrsG",
+      "securityQuestion": "¿Marca de tu celular?",
+      "securityAnswer": "samsung"
+    },
+    {
+      "username": "sofiaruiz",
+      "password": "$2b$10$ODEafLkhzgNpNjk8MJwFYOgYpU1BFhYT/QQNE2IykEKt2TQR71R7C",
+      "securityQuestion": "¿Nombre de tu mejor amigo?",
+      "securityAnswer": "carlos"
+    },
+    {
+      "username": "carlosramirez",
+      "password": "$2b$10$hJM5aUB9FzPIsO9Z.H1sHOkQokOJ3OyE7oaRfzaDxR3dT7LKHXtVm",
+      "securityQuestion": "¿Equipo de fútbol?",
+      "securityAnswer": "barcelona"
+    },
+    {
+      "username": "isabeltorres",
+      "password": "$2b$10$EHCePjOy6WHQswBcZptTH.I0KCycrWakRKr79/EcQ6nMl2DY1xURK",
+      "securityQuestion": "¿Libro favorito?",
+      "securityAnswer": "cien años"
+    },
+    {
+      "username": "javierflores",
+      "password": "$2b$10$bSuCGo4P9vL8oTiR2.PINe9zW2frdmShRBF3OXQJmIWEUY.SJvYgG",
+      "securityQuestion": "¿Serie favorita?",
+      "securityAnswer": "breaking bad"
+    },
+    {
+      "username": "patriciamorales",
+      "password": "$2b$10$g5pnGLd3yxKHgnCPsdbiR./u52ULkPLMMy2jWdyMypfODn/5DVvFS",
+      "securityQuestion": "¿Hobby favorito?",
+      "securityAnswer": "leer"
+    },
+    {
+      "username": "diegorojas",
+      "password": "$2b$10$w0P328qSCXqqVHs5EIJ3ZOBYMeDLiqgCaInR7s0xol4rqVUom9Qs.",
+      "securityQuestion": "¿Bebida favorita?",
+      "securityAnswer": "cafe"
+    },
+    {
+      "username": "valeriavargas",
+      "password": "$2b$10$o/g2T6HK.yPj2QvzG/cmb.9D5B0aXu9xfEZ/PfpRjCkko54V.NyhG",
+      "securityQuestion": "¿Animal favorito?",
+      "securityAnswer": "delfin"
+    },
+    {
+      "username": "fernandocastro",
+      "password": "$2b$10$sIy39PC6XJiVI0Pqvq0puus7ZIsSAgF4FzahaMK4LgohfJ39MyCz6",
+      "securityQuestion": "¿Videojuego favorito?",
+      "securityAnswer": "minecraft"
+    },
+    {
+      "username": "elenacruz",
+      "password": "$2b$10$THuX3deTBOquLhfEZIf/qO69MSM9FUsfa.y7vVqMQN8KdGS5eYQ/q",
+      "securityQuestion": "¿Deporte favorito?",
+      "securityAnswer": "natacion"
+    },
+    {
+      "username": "rauljimenez",
+      "password": "$2b$10$U6zZjHI4Az22qfQGf45gBueq3KHctcoALnL.6HJcWzbqcKts3njTO",
+      "securityQuestion": "¿Cantante favorito?",
+      "securityAnswer": "shakira"
+    },
+    {
+      "username": "silviaperez",
+      "password": "$2b$10$WakgPh6EI16sK95OFQhF3Oll6QK2qpAw/qIHroZMVdYVICeKVTJU",
+      "securityQuestion": "¿Estación del año?",
+      "securityAnswer": "primavera"
+    }
+  ]
+}
